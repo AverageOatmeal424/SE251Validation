@@ -1,0 +1,54 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Week 2 Lab</title>
+<link type="text/css" rel="stylesheet" href="style.css" />
+<script type="text/javascript" src="week2.js"></script>
+
+</head>
+
+<body>
+
+<div id="form">
+	
+    <form name="info">
+    <p>
+    First Name <br />
+    <input type="text" id="first-name" pattern="/\w+|-/g"/> <span id="fn-error"> </span>
+    </p>
+    
+    <p>
+   	Last Name <br />
+    <input type="text" id="last-name" pattern="/\w+|-/g"/> <span id="ln-error"> </span>
+    </p>
+    
+    <p>
+   	Email <br />
+    <input type="text" id="email" pattern="\b[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}\b"> <span id="email-error"> </span> 
+    <!-- Email regular expression from www.regular-expressions.info -->
+    </p>
+
+    <p>
+   	Email Confirmation <br />
+    <input type="text" id="email-confirm" pattern="\b[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}\b"/> <span id="email-confirm-error"> </span>
+    </p>
+    
+    <p>
+   	Phone Number <br />
+    <input type="text" id="phone" pattern="/\d{10}/g"/> <span id="phone-error"> </span>
+    </p>
+    
+    <input type="button" value="submit" id="btn-submit" onclick="" />
+    </form>
+
+</div>
+
+<div id="confirmation">
+	<h1>Confirmation</h1>
+    <p id="info">
+    </p>
+</div>
+
+</body>
+</html>
